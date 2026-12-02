@@ -6,7 +6,7 @@ This project uses experimental data from two spring-coupled pendulums to identif
 
 | File or folder | Purpose |
 | --- | --- |
-| `EXPERIMENTALPENDULUMFILE2(1).ipynb` | Trains SREINet, reconstructs the learned equations, and simulates the pendulum motion. |
+| `DoublePendulumModel.ipynb` | Trains SREINet, reconstructs the learned equations, and simulates the pendulum motion. |
 | `SINDy_Coupled_Pendulums.ipynb` | Fits a SINDy model and compares its simulated motion with experimental trials. |
 | `scope_outputs/` | Contains the 12 experimental trials, named `scope_0.csv` through `scope_11.csv`. |
 
